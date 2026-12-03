@@ -11,9 +11,9 @@ const EXAM_QUESTIONS = [
   { id: 7,  question: "What is a hypothesis?", options: ["A fact", "A result", "An experiment", "A prediction"], correctIndex: 3 },
   { id: 8,  question: "What does standard deviation measure?", options: ["The average value", "The spread of the values", "The most common value", "The middle value"], correctIndex: 1 },
   { id: 9,  question: "What is not a sampling method?", options: ["Stratified sampling", "Snowball sampling", "Experimental sampling", "Convenience sampling"], correctIndex: 2 },
-  { id: 10, question: "What does this graph show?", image: "images/positive-skew.png", options: ["Platykurtic distribution", "Negatively skewed distribution", "Leptokurtic distribution", "Positively skewed distribution"], correctIndex: 3 },
-  { id: 11, question: "What type of graph is this?", image: "images/bar-chart.png", options: ["Bar chart", "Bar pie", "Bar box", "Bar line"], correctIndex: 0 },
-  { id: 12, question: "What type of graph is this?", image: "images/scatter-plot.png", options: ["Scatter plot", "Clustered strata", "Negative correlation", "Histogram"], correctIndex: 0 },
+  { id: 10, question: "What does this graph show?", image: "Exams/images/positive-skew.png", options: ["Platykurtic distribution", "Negatively skewed distribution", "Leptokurtic distribution", "Positively skewed distribution"], correctIndex: 3 },
+  { id: 11, question: "What type of graph is this?", image: "Exams/images/bar-chart.png", options: ["Bar chart", "Bar pie", "Bar box", "Bar line"], correctIndex: 0 },
+  { id: 12, question: "What type of graph is this?", image: "Exams/images/scatter-plot.png", options: ["Scatter plot", "Clustered strata", "Negative correlation", "Histogram"], correctIndex: 0 },
   { id: 13, question: "What is experimental research?", options: ["Observing without changing anything", "Testing cause and effect", "Describing correlation", "Reproducing the literature review"], correctIndex: 1 },
   { id: 14, question: "What is the independent variable?", options: ["The variable that is measured", "The variable that doesn't change", "The variable that is changed", "The variable of the distribution"], correctIndex: 2 },
   { id: 15, question: "What is the dependent variable?", options: ["The variable that is measured", "The variable that doesn't change", "The variable that is changed", "The variable of the distribution"], correctIndex: 0 }
