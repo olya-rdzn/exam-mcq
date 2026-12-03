@@ -2,8 +2,8 @@
 //  ONE QUIZ = ONE FILE in the Exams/ folder.
 // ============================================================
 const QUIZ_TITLE = "Intro to Statistics";
-const QUIZ_SECONDS = 40;
-const QUIZ_MUSIC = "";
+const QUIZ_SECONDS = 45;
+const QUIZ_MUSIC = "https://www.youtube.com/watch?v=oPVte6aMprI";
 const EXAM_QUESTIONS = [
   { id: 1,  question: "What is the mode?", options: ["The middle value in a data set", "The average of all values", "The most frequently occurring value", "The difference between the highest and lowest values"], correctIndex: 2 },
   { id: 2,  question: "What does the mean measure?", options: ["The most common value", "The middle value", "The spread of values", "The average of all values"], correctIndex: 3 },
