@@ -1,4 +1,4 @@
-const QUIZ_TITLE = "Intro to Statistics";
+const QUIZ_TITLE = "Research Methodology WS_2026";
 const QUIZ_SECONDS = 45;
 const QUIZ_MUSIC = "https://www.youtube.com/watch?v=oPVte6aMprI";
 const EXAM_QUESTIONS = [
