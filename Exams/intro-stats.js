@@ -1,6 +1,3 @@
-// ============================================================
-//  ONE QUIZ = ONE FILE in the Exams/ folder.
-// ============================================================
 const QUIZ_TITLE = "Intro to Statistics";
 const QUIZ_SECONDS = 45;
 const QUIZ_MUSIC = "https://www.youtube.com/watch?v=oPVte6aMprI";
