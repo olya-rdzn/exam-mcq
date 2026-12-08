@@ -1,20 +1,22 @@
-const QUIZ_TITLE = "Research Methodology WS_2026";
-const QUIZ_SECONDS = 45;
-const QUIZ_MUSIC = "https://www.youtube.com/watch?v=oPVte6aMprI";
-const EXAM_QUESTIONS = [
-  { id: 1,  question: "What is the mode?", options: ["The middle value in a data set", "The average of all values", "The most frequent value", "The difference between the highest and lowest values"], correctIndex: 2 },
-  { id: 2,  question: "What does the mean measure?", options: ["The most common value", "The middle value", "The spread of values", "The average of all values"], correctIndex: 3 },
-  { id: 3,  question: "What is the median?", options: ["The middle value", "The most frequent value", "The average of the values", "The range of the data"], correctIndex: 0 },
-  { id: 4,  question: "What does \"quantitative\" mean?", options: ["Data based on literature review", "Data based on numbers", "Data based on interviews", "Data based on variables"], correctIndex: 1 },
-  { id: 5,  question: "What is a sample?", options: ["The whole population", "The average of the population", "A part of the population", "A type of a population"], correctIndex: 2 },
-  { id: 6,  question: "What is a population in statistics?", options: ["The entire group being studied", "A small selected group", "A variable of the people", "All people"], correctIndex: 0 },
-  { id: 7,  question: "What is a hypothesis?", options: ["A fact", "A result", "An experiment", "A prediction"], correctIndex: 3 },
-  { id: 8,  question: "What does standard deviation measure?", options: ["The average value", "The spread of the values", "The most common value", "The middle value"], correctIndex: 1 },
-  { id: 9,  question: "What is not a sampling method?", options: ["Stratified sampling", "Snowball sampling", "Experimental sampling", "Convenience sampling"], correctIndex: 2 },
-  { id: 10, question: "What does this graph show?", image: "Exams/images/positive-skew.png", options: ["Platykurtic distribution", "Negatively skewed distribution", "Leptokurtic distribution", "Positively skewed distribution"], correctIndex: 3 },
-  { id: 11, question: "What type of graph is this?", image: "Exams/images/bar-chart.png", options: ["Bar chart", "Bar pie", "Bar box", "Bar line"], correctIndex: 0 },
-  { id: 12, question: "What type of graph is this?", image: "Exams/images/scatter-plot.png", options: ["Scatter plot", "Clustered strata", "Negative correlation", "Histogram"], correctIndex: 0 },
-  { id: 13, question: "What is experimental research?", options: ["Observing without changing anything", "Testing cause and effect", "Describing correlation", "Reproducing the literature review"], correctIndex: 1 },
-  { id: 14, question: "What is the independent variable?", options: ["The variable that is measured", "The variable that doesn't change", "The variable that is changed", "The variable of the distribution"], correctIndex: 2 },
-  { id: 15, question: "What is the dependent variable?", options: ["The variable that is measured", "The variable that doesn't change", "The variable that is changed", "The variable of the distribution"], correctIndex: 0 }
-];
+{
+  "title": "RM — mock exam, chill guys",
+  "seconds": 45,
+  "music": "https://www.youtube.com/watch?v=oPVte6aMprI",
+  "questions": [
+    { "id": 1,  "question": "What is the mean?", "options": ["The most frequent value", "The average of all values", "The middle value", "The spread of the values"], "correctIndex": 1 },
+    { "id": 2,  "question": "What does the mode tell you?", "options": ["The value that appears most often", "The value in the middle", "The average of the values", "The difference between extremes"], "correctIndex": 0 },
+    { "id": 3,  "question": "What is qualitative data?", "options": ["Data based on numbers", "Data based on categories or descriptions", "Data based on calculations", "Data based on experiments"], "correctIndex": 1 },
+    { "id": 4,  "question": "What is a variable in statistics?", "options": ["A fixed rule of the study", "A characteristic that can take different values", "The conclusion of an experiment", "A type of sampling method"], "correctIndex": 1 },
+    { "id": 5,  "question": "What is a parameter?", "options": ["A number that describes a sample", "A number that describes a population", "A type of graph", "A prediction about an outcome"], "correctIndex": 1 },
+    { "id": 6,  "question": "You interview 50 random teachers in the country. The 50 teachers are the...", "options": ["Population", "Parameter", "Sample", "Variable"], "correctIndex": 2 },
+    { "id": 7,  "question": "Which sampling method asks existing participants to recruit further participants?", "options": ["Stratified sampling", "Systematic sampling", "Convenience sampling", "Snowball sampling"], "correctIndex": 3 },
+    { "id": 8,  "question": "What is a hypothesis in research?", "options": ["A proven conclusion", "A testable prediction", "A statistical formula", "A random result"], "correctIndex": 1 },
+    { "id": 9,  "question": "What is the range of a data set?", "options": ["The average of the values", "The difference between the highest and lowest values", "The most common value", "The number of data points"], "correctIndex": 1 },
+    { "id": 10, "question": "What does this graph show?", "image": "images/negative-skew.png", "options": ["Positively skewed distribution", "Normal distribution", "Negatively skewed distribution", "Uniform distribution"], "correctIndex": 2 },
+    { "id": 11, "question": "Which type of graph uses connected dots to show a trend over time?", "options": ["Pie chart", "Line graph", "Histogram", "Bar chart"], "correctIndex": 1 },
+    { "id": 12, "question": "Which type of graph shows parts of a whole as slices?", "options": ["Pie chart", "Scatter plot", "Box plot", "Histogram"], "correctIndex": 0 },
+    { "id": 13, "question": "What is descriptive research?", "options": ["Testing cause and effect", "Observing and describing without changing anything", "Recruiting participants through referrals", "Comparing two populations with numbers"], "correctIndex": 1 },
+    { "id": 14, "question": "In a study on exercise and mood, what is the dependent variable?", "options": ["The amount of exercise", "The participants' mood scores", "The duration of the study", "The research hypothesis"], "correctIndex": 1 },
+    { "id": 15, "question": "In a study on sleep and concentration, what is the independent variable?", "options": ["The concentration test scores", "The number of participants", "The amount of sleep", "The control group"], "correctIndex": 2 }
+  ]
+}
