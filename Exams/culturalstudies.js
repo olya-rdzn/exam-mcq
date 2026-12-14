@@ -1,5 +1,5 @@
 const QUIZ_TITLE = "Cultural Studies";
-const QUIZ_SECONDS = 40;
+const QUIZ_SECONDS = 45;
 const QUIZ_MUSIC = "https://www.youtube.com/watch?v=RLlzKraARAw";
 const EXAM_QUESTIONS = [
   { id: 1,  question: "🇸🇦 Which flag is this?", options: ["UAE", "Jordan", "Egypt", "Saudi Arabia"], correctIndex: 3 },
