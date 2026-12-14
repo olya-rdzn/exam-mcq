@@ -1,0 +1,35 @@
+const QUIZ_TITLE = "Cultural Studies";
+const QUIZ_SECONDS = 40;
+const QUIZ_MUSIC = "https://www.youtube.com/watch?v=RLlzKraARAw";
+const EXAM_QUESTIONS = [
+  { id: 1,  question: "🇸🇦 Which flag is this?", options: ["UAE", "Jordan", "Egypt", "Saudi Arabia"], correctIndex: 3 },
+  { id: 2,  question: "What's the highest mountain of Africa?", options: ["Serengeti", "Kilimanjaro", "Swahili", "Chimborazo"], correctIndex: 1 },
+  { id: 3,  question: "Capital of New Zealand:", options: ["Auckland", "Sydney", "Wellington", "Canberra"], correctIndex: 2 },
+  { id: 4,  question: "What is the sitar?", options: ["Music instrument", "War dance", "Spicy food", "Religious temple"], correctIndex: 0 },
+  { id: 5,  question: "What is this?", image: "Exams/images/angkor-wat.jpg", options: ["Angkor Wat", "Pattaya", "Bagan", "Bali"], correctIndex: 0 },
+  { id: 6,  question: "What is the political system of Thailand?", options: ["Communism", "Monarchy", "Democracy", "Military junta"], correctIndex: 1 },
+  { id: 7,  question: "🇧🇷 Which flag is this?", options: ["Brazil", "Colombia", "Portugal", "Argentina"], correctIndex: 0 },
+  { id: 8,  question: "Where are the Aboriginals from?", options: ["America", "India", "Australia", "Africa"], correctIndex: 2 },
+  { id: 9,  question: "Capital of the Philippines:", options: ["Jakarta", "Manila", "Bangkok", "Hanoi"], correctIndex: 1 },
+  { id: 10, question: "What is the haka?", options: ["Maori dance", "Hawaiian instrument", "African religion", "American food"], correctIndex: 0 },
+  { id: 11, question: "Where is this?", image: "Exams/images/machu-picchu.jpg", options: ["México", "Indonesia", "Peru", "Jordan"], correctIndex: 2 },
+  { id: 12, question: "What is the official language of Brazil?", options: ["Spanish", "Portuguese", "French", "Quechua"], correctIndex: 1 },
+  { id: 13, question: "🇻🇳 Which flag is this?", options: ["Vietnam", "China", "Cambodia", "Laos"], correctIndex: 0 },
+  { id: 14, question: "What is the main religion in Bali?", options: ["Islam", "Hinduism", "Buddhism", "Christianity"], correctIndex: 1 },
+  { id: 15, question: "Capital of Australia:", options: ["Sydney", "Melbourne", "Canberra", "Perth"], correctIndex: 2 },
+  { id: 16, question: "Where is samba from?", options: ["Argentina", "Brazil", "Cuba", "Portugal"], correctIndex: 1 },
+  { id: 17, question: "Where is this?", image: "Exams/images/taj-mahal.jpg", options: ["Delhi", "Jaipur", "Agra", "Mumbai"], correctIndex: 2 },
+  { id: 18, question: "Who speaks Quechua?", options: ["Incas", "Mayans", "Aztecs", "Navajo"], correctIndex: 0 },
+  { id: 19, question: "🇦🇺 Which flag is this?", options: ["New Zealand", "Fiji", "Australia", "Mongolia"], correctIndex: 2 },
+  { id: 20, question: "In which US state is the Grand Canyon?", options: ["California", "Montana", "Arizona", "Texas"], correctIndex: 2 },
+  { id: 21, question: "Capital of Iran:", options: ["Baghdad", "Tehran", "Kabul", "Cairo"], correctIndex: 1 },
+  { id: 22, question: "Where is this?", image: "Exams/images/mecca.jpg", options: ["Medina", "Mecca", "Jerusalem", "Petra"], correctIndex: 1 },
+  { id: 23, question: "Where is this?", image: "Exams/images/samarkand.jpg", options: ["Kazakhstan", "Turkmenistan", "Uzbekistan", "Azerbaijan"], correctIndex: 2 },
+  { id: 24, question: "🇧🇩 Which flag is this?", options: ["Pakistan", "Bangladesh", "India", "Nepal"], correctIndex: 1 },
+  { id: 25, question: "Dravidian languages are spoken mainly in…", options: ["North India", "South India", "East India", "West India"], correctIndex: 1 },
+  { id: 26, question: "Famous music genre from Jamaica?", options: ["Reggae", "Samba", "Country", "Reggaeton"], correctIndex: 0 },
+  { id: 27, question: "Capital of Kenya:", options: ["Nairobi", "Addis Ababa", "Dar es Salaam", "Kampala"], correctIndex: 0 },
+  { id: 28, question: "Main religion in Thailand?", options: ["Christianity", "Hinduism", "Buddhism", "Shamanism"], correctIndex: 2 },
+  { id: 29, question: "What is the political system of Cuba?", options: ["Communism", "Monarchy", "Democracy", "Military junta"], correctIndex: 0 },
+  { id: 30, question: "Where does the word \"chocolate\" come from?", options: ["Nahuatl", "Quechua", "Mayan", "Inca"], correctIndex: 0 }
+];
